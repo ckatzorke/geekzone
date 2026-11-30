@@ -2,9 +2,9 @@
  "year": 2026,
  "listName": "Geekzone PLAY 2026",
  "listUrl": "https://backloggd.com/u/katzenmann/list/geekzone-play-2026/",
- "generated": "2026-11-27",
- "entries": 92,
- "count": 85,
+ "generated": "2026-11-30",
+ "entries": 93,
+ "count": 86,
  "episodes": [
   {
    "id": "GZ117",
@@ -89,6 +89,13 @@
    "title": "PLAY - Der Mitternachts-Fleischzug",
    "date": "2026-11-01",
    "url": "https://www.geekzone.de/142-gz140/"
+  },
+  {
+   "id": "GZ142",
+   "no": 142,
+   "title": "PLAY - Der Engine iPhone Effekt",
+   "date": "2026-11-29",
+   "url": "https://www.geekzone.de/144-gz142/"
   }
  ],
  "games": [
@@ -1703,6 +1710,14 @@
      "url": "https://www.geekzone.de/142-gz140/",
      "date": "2026-11-01",
      "how": "match"
+    },
+    {
+     "id": "GZ142",
+     "no": 142,
+     "title": "PLAY - Der Engine iPhone Effekt",
+     "url": "https://www.geekzone.de/144-gz142/",
+     "date": "2026-11-29",
+     "how": "match"
     }
    ]
   },
@@ -1728,6 +1743,14 @@
      "title": "PLAY - Der Mitternachts-Fleischzug",
      "url": "https://www.geekzone.de/142-gz140/",
      "date": "2026-11-01",
+     "how": "match"
+    },
+    {
+     "id": "GZ142",
+     "no": 142,
+     "title": "PLAY - Der Engine iPhone Effekt",
+     "url": "https://www.geekzone.de/144-gz142/",
+     "date": "2026-11-29",
      "how": "match"
     }
    ]
@@ -1827,6 +1850,14 @@
      "url": "https://www.geekzone.de/137-gz135/",
      "date": "2026-09-07",
      "how": "match"
+    },
+    {
+     "id": "GZ142",
+     "no": 142,
+     "title": "PLAY - Der Engine iPhone Effekt",
+     "url": "https://www.geekzone.de/144-gz142/",
+     "date": "2026-11-29",
+     "how": "match"
     }
    ]
   },
@@ -1837,7 +1868,16 @@
    "entries": 1,
    "url": "https://backloggd.com/games/the-legend-of-zelda-ocarina-of-time--1/",
    "cover": "assets/games/the-legend-of-zelda-ocarina-of-time--1.jpg",
-   "episodes": []
+   "episodes": [
+    {
+     "id": "GZ142",
+     "no": 142,
+     "title": "PLAY - Der Engine iPhone Effekt",
+     "url": "https://www.geekzone.de/144-gz142/",
+     "date": "2026-11-29",
+     "how": "match"
+    }
+   ]
   },
   {
    "slug": "call-of-duty-modern-warfare-4",
@@ -1846,7 +1886,16 @@
    "entries": 1,
    "url": "https://backloggd.com/games/call-of-duty-modern-warfare-4/",
    "cover": "assets/games/call-of-duty-modern-warfare-4.jpg",
-   "episodes": []
+   "episodes": [
+    {
+     "id": "GZ142",
+     "no": 142,
+     "title": "PLAY - Der Engine iPhone Effekt",
+     "url": "https://www.geekzone.de/144-gz142/",
+     "date": "2026-11-29",
+     "how": "match"
+    }
+   ]
   },
   {
    "slug": "grand-theft-auto-v--1",
@@ -1855,16 +1904,52 @@
    "entries": 1,
    "url": "https://backloggd.com/games/grand-theft-auto-v--1/",
    "cover": "assets/games/grand-theft-auto-v--1.jpg",
-   "episodes": []
+   "episodes": [
+    {
+     "id": "GZ142",
+     "no": 142,
+     "title": "PLAY - Der Engine iPhone Effekt",
+     "url": "https://www.geekzone.de/144-gz142/",
+     "date": "2026-11-29",
+     "how": "match"
+    }
+   ]
+  },
+  {
+   "slug": "castlevania-belmonts-curse",
+   "title": "Castlevania: Belmont's Curse",
+   "position": 91,
+   "entries": 1,
+   "url": "https://backloggd.com/games/castlevania-belmonts-curse/",
+   "cover": "assets/games/castlevania-belmonts-curse.jpg",
+   "episodes": [
+    {
+     "id": "GZ142",
+     "no": 142,
+     "title": "PLAY - Der Engine iPhone Effekt",
+     "url": "https://www.geekzone.de/144-gz142/",
+     "date": "2026-11-29",
+     "how": "match"
+    }
+   ]
   },
   {
    "slug": "tomb-raider-legend",
    "title": "Tomb Raider: Legend",
-   "position": 91,
+   "position": 92,
    "entries": 1,
    "url": "https://backloggd.com/games/tomb-raider-legend/",
    "cover": "assets/games/tomb-raider-legend.jpg",
-   "episodes": []
+   "episodes": [
+    {
+     "id": "GZ142",
+     "no": 142,
+     "title": "PLAY - Der Engine iPhone Effekt",
+     "url": "https://www.geekzone.de/144-gz142/",
+     "date": "2026-11-29",
+     "how": "match"
+    }
+   ]
   }
  ]
 }
