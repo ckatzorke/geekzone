@@ -89,7 +89,7 @@ Flop: Star Wars: Galactic Racer
 1. The Furious
 2. Spider-Man: Brand New Day
 3. Obsession
-Flop: The End of Oak Street
+Flop: Scream 7
 
 ### Serien
 1. Widow's Bay
@@ -100,5 +100,5 @@ Flop: Below
 ### Spiele
 1. Big Walk
 2. Pragmata
-3. Mortal Shell II
+3. Mortal Shell II, Nioh 3
 Flop: Beast of Reincarnation
