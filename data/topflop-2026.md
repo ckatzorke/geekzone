@@ -86,19 +86,19 @@ Flop: Star Wars: Galactic Racer
 ## Christian
 
 ### Filme
-1. The Furious
-2. Spider-Man: Brand New Day
-3. Obsession
-Flop: Scream 7
+1. Bugonia
+2. Weapons
+3. Mad Max: Fury Road
+Flop: In the Lost Lands
 
 ### Serien
-1. Widow's Bay
-2. Carrie, Stranger Things, Nocturne ??
-3. A Knight of the Seven Kingdoms
-Flop: Below
+1. Pluribus
+2. Fallout
+3. Breaking Bad
+Flop: Under the Dome
 
 ### Spiele
-1. Big Walk
-2. Pragmata
-3. Mortal Shell II, Nioh 3
-Flop: Beast of Reincarnation
+1. Saros
+2. Clair Obscur: Expedition 33
+3. Death Stranding 2: On the Beach
+Flop: Star Wars: Galactic Racer
