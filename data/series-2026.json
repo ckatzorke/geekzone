@@ -2,9 +2,9 @@
  "year": 2026,
  "listName": "Geekzone 2026",
  "listUrl": "https://www.serializd.com/list/474625",
- "generated": "2026-11-27",
- "count": 58,
- "shows": 57,
+ "generated": "2026-12-14",
+ "count": 62,
+ "shows": 61,
  "episodes": [
   {
    "id": "GZ118",
@@ -96,6 +96,13 @@
    "title": "WATCH - Am Ende der Eichelstraße",
    "date": "2026-11-17",
    "url": "https://www.geekzone.de/143-gz141/"
+  },
+  {
+   "id": "GZ143",
+   "no": 143,
+   "title": "WATCH - Kom-BUU-cha",
+   "date": "2026-12-13",
+   "url": "https://www.geekzone.de/145-gz143/"
   }
  ],
  "series": [
@@ -1357,7 +1364,7 @@
    "premiere": "2026-06-24",
    "added": "2026-10-16T21:47:39Z",
    "position": 48,
-   "rating": 3.19,
+   "rating": 3.23,
    "url": "https://www.serializd.com/show/The-Killings-at-Parrish-Station-301284/season/476429/1",
    "poster": "assets/series/301284-476429.jpg",
    "episodes": [
@@ -1405,7 +1412,7 @@
    "premiere": "2026-10-15",
    "added": "2026-11-16T21:59:48Z",
    "position": 50,
-   "rating": 3.81,
+   "rating": 3.8,
    "url": "https://www.serializd.com/show/Crystal-Lake-213562/season/314829/1",
    "poster": "assets/series/213562-314829.jpg",
    "episodes": [
@@ -1429,7 +1436,7 @@
    "premiere": "2026-11-01",
    "added": "2026-11-16T21:59:48Z",
    "position": 51,
-   "rating": 4.11,
+   "rating": 3.97,
    "url": "https://www.serializd.com/show/Dexter-Resurrection-259909/season/479648/2",
    "poster": "assets/series/259909-479648.jpg",
    "episodes": [
@@ -1453,7 +1460,7 @@
    "premiere": "2021-11-14",
    "added": "2026-11-16T21:59:48Z",
    "position": 52,
-   "rating": 4.16,
+   "rating": 4.15,
    "url": "https://www.serializd.com/show/Yellowjackets-117488",
    "poster": "assets/series/117488-0.jpg",
    "episodes": [
@@ -1477,7 +1484,7 @@
    "premiere": "2026-11-06",
    "added": "2026-11-16T21:59:48Z",
    "position": 53,
-   "rating": 3.32,
+   "rating": 3.29,
    "url": "https://www.serializd.com/show/Die-Friesenjunkies-339037/season/551351/1",
    "poster": "assets/series/339037-551351.jpg",
    "episodes": [
@@ -1501,7 +1508,7 @@
    "premiere": "1993-09-10",
    "added": "2026-11-16T22:38:19Z",
    "position": 54,
-   "rating": 4.22,
+   "rating": 4.21,
    "url": "https://www.serializd.com/show/The-X-Files-4087/season/12078/1",
    "poster": "assets/series/4087-12078.jpg",
    "episodes": [
@@ -1525,7 +1532,7 @@
    "premiere": "2024-09-22",
    "added": "2026-11-16T22:38:19Z",
    "position": 55,
-   "rating": 3.8,
+   "rating": 3.81,
    "url": "https://www.serializd.com/show/Matlock-226174/season/340272/1",
    "poster": "assets/series/226174-340272.jpg",
    "episodes": [
@@ -1549,7 +1556,7 @@
    "premiere": "2026-10-23",
    "added": "2026-11-16T22:38:19Z",
    "position": 56,
-   "rating": 3.19,
+   "rating": 3.18,
    "url": "https://www.serializd.com/show/Lupin-96677/season/456251/3",
    "poster": "assets/series/96677-456251.jpg",
    "episodes": [
@@ -1573,7 +1580,7 @@
    "premiere": "2026-10-29",
    "added": "2026-11-16T22:38:19Z",
    "position": 57,
-   "rating": 3.6,
+   "rating": 3.66,
    "url": "https://www.serializd.com/show/Nocturne-292741/season/458731/1",
    "poster": "assets/series/292741-458731.jpg",
    "episodes": [
@@ -1583,6 +1590,102 @@
      "title": "WATCH - Am Ende der Eichelstraße",
      "url": "https://www.geekzone.de/143-gz141/",
      "date": "2026-11-17",
+     "how": "match"
+    }
+   ]
+  },
+  {
+   "slug": "serie-84773-s3",
+   "title": "The Lord of the Rings: The Rings of Power",
+   "year": null,
+   "season": 3,
+   "seasonName": "Season 3",
+   "episodeCount": 8,
+   "premiere": "2026-11-11",
+   "added": "2026-12-11T22:40:31Z",
+   "position": 58,
+   "rating": 3.53,
+   "url": "https://www.serializd.com/show/The-Lord-of-the-Rings-The-Rings-of-Power-84773/season/467821/3",
+   "poster": "assets/series/84773-467821.jpg",
+   "episodes": [
+    {
+     "id": "GZ143",
+     "no": 143,
+     "title": "WATCH - Kom-BUU-cha",
+     "url": "https://www.geekzone.de/145-gz143/",
+     "date": "2026-12-13",
+     "how": "match"
+    }
+   ]
+  },
+  {
+   "slug": "serie-171802",
+   "title": "Blade Runner 2099",
+   "year": null,
+   "season": null,
+   "seasonName": null,
+   "episodeCount": null,
+   "premiere": "2026-11-24",
+   "added": "2026-12-11T22:40:31Z",
+   "position": 59,
+   "rating": 3.25,
+   "url": "https://www.serializd.com/show/Blade-Runner-2099-171802",
+   "poster": "assets/series/171802-0.jpg",
+   "episodes": [
+    {
+     "id": "GZ143",
+     "no": 143,
+     "title": "WATCH - Kom-BUU-cha",
+     "url": "https://www.geekzone.de/145-gz143/",
+     "date": "2026-12-13",
+     "how": "inferred"
+    }
+   ]
+  },
+  {
+   "slug": "serie-236235",
+   "title": "The Gentlemen",
+   "year": null,
+   "season": null,
+   "seasonName": null,
+   "episodeCount": null,
+   "premiere": "2024-03-07",
+   "added": "2026-12-11T22:40:31Z",
+   "position": 60,
+   "rating": 3.79,
+   "url": "https://www.serializd.com/show/The-Gentlemen-236235",
+   "poster": "assets/series/236235-0.jpg",
+   "episodes": [
+    {
+     "id": "GZ143",
+     "no": 143,
+     "title": "WATCH - Kom-BUU-cha",
+     "url": "https://www.geekzone.de/145-gz143/",
+     "date": "2026-12-13",
+     "how": "match"
+    }
+   ]
+  },
+  {
+   "slug": "serie-2190-s29",
+   "title": "South Park",
+   "year": null,
+   "season": 29,
+   "seasonName": "Season 29",
+   "episodeCount": 6,
+   "premiere": "2026-09-16",
+   "added": "2026-12-11T22:40:31Z",
+   "position": 61,
+   "rating": 3.53,
+   "url": "https://www.serializd.com/show/South-Park-2190/season/517335/29",
+   "poster": "assets/series/2190-517335.jpg",
+   "episodes": [
+    {
+     "id": "GZ143",
+     "no": 143,
+     "title": "WATCH - Kom-BUU-cha",
+     "url": "https://www.geekzone.de/145-gz143/",
+     "date": "2026-12-13",
      "how": "match"
     }
    ]

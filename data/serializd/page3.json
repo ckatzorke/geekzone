@@ -8,7 +8,7 @@
             "bannerImage": "/9XfUjpDmFKLG9EYLzSTX2jj5JR8.jpg",
             "premiereDate": "2026-06-24",
             "seasonId": 476429,
-            "averageRating": 6.38,
+            "averageRating": 6.45,
             "season": {
                 "id": 476429,
                 "seasonId": 476429,
@@ -43,7 +43,7 @@
             "bannerImage": "/3ENhExiD2fcjk5FX0AcAXcvLu9N.jpg",
             "premiereDate": "2026-10-15",
             "seasonId": 314829,
-            "averageRating": 7.61,
+            "averageRating": 7.6,
             "season": {
                 "id": 314829,
                 "seasonId": 314829,
@@ -65,7 +65,7 @@
             "bannerImage": "/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
             "premiereDate": "2025-07-13",
             "seasonId": 479648,
-            "averageRating": 8.22,
+            "averageRating": 7.94,
             "season": {
                 "id": 479648,
                 "seasonId": 479648,
@@ -87,7 +87,7 @@
             "bannerImage": "/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg",
             "premiereDate": "2021-11-14",
             "seasonId": null,
-            "averageRating": 8.31,
+            "averageRating": 8.3,
             "season": null,
             "episode": null,
             "description": null
@@ -100,7 +100,7 @@
             "bannerImage": "/e7vupAA1rs2MsRdMdOxyayk7a6X.jpg",
             "premiereDate": "2026-11-06",
             "seasonId": 551351,
-            "averageRating": 6.64,
+            "averageRating": 6.59,
             "season": {
                 "id": 551351,
                 "seasonId": 551351,
@@ -122,7 +122,7 @@
             "bannerImage": "/rcBx0p8h51LHceyhquYMxbspJQu.jpg",
             "premiereDate": "1993-09-10",
             "seasonId": 12078,
-            "averageRating": 8.44,
+            "averageRating": 8.43,
             "season": {
                 "id": 12078,
                 "seasonId": 12078,
@@ -144,7 +144,7 @@
             "bannerImage": "/6kEAVyhalzv4HCAfnLfXUcF3nQZ.jpg",
             "premiereDate": "2024-09-22",
             "seasonId": 340272,
-            "averageRating": 7.6,
+            "averageRating": 7.62,
             "season": {
                 "id": 340272,
                 "seasonId": 340272,
@@ -166,7 +166,7 @@
             "bannerImage": "/h6Z2oogE4mJk2uffdtIlLhb0EHx.jpg",
             "premiereDate": "2021-01-08",
             "seasonId": 456251,
-            "averageRating": 6.37,
+            "averageRating": 6.36,
             "season": {
                 "id": 456251,
                 "seasonId": 456251,
@@ -188,7 +188,7 @@
             "bannerImage": "/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
             "premiereDate": "2026-10-29",
             "seasonId": 458731,
-            "averageRating": 7.21,
+            "averageRating": 7.32,
             "season": {
                 "id": 458731,
                 "seasonId": 458731,
@@ -198,6 +198,76 @@
                 "overview": "",
                 "posterPath": "/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
                 "seasonNumber": 1
+            },
+            "episode": null,
+            "description": null
+        },
+        {
+            "showId": 84773,
+            "position": 58,
+            "dateAdded": "2026-12-11T22:40:31Z",
+            "showName": "The Lord of the Rings: The Rings of Power",
+            "bannerImage": "/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
+            "premiereDate": "2022-09-01",
+            "seasonId": 467821,
+            "averageRating": 7.06,
+            "season": {
+                "id": 467821,
+                "seasonId": 467821,
+                "airDate": "2026-11-11",
+                "episodeCount": 8,
+                "name": "Season 3",
+                "overview": "Jumping forward several years from the events of Season Two, Season Three takes place at the height of the War of the Elves and Sauron, as the Dark Lord seeks to craft the One Ring that will give him the edge he needs to win the war, bind all peoples to his will - and at last rule all Middle-earth.",
+                "posterPath": "/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
+                "seasonNumber": 3
+            },
+            "episode": null,
+            "description": null
+        },
+        {
+            "showId": 171802,
+            "position": 59,
+            "dateAdded": "2026-12-11T22:40:31Z",
+            "showName": "Blade Runner 2099",
+            "bannerImage": "/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
+            "premiereDate": "2026-11-24",
+            "seasonId": null,
+            "averageRating": 6.5,
+            "season": null,
+            "episode": null,
+            "description": null
+        },
+        {
+            "showId": 236235,
+            "position": 60,
+            "dateAdded": "2026-12-11T22:40:31Z",
+            "showName": "The Gentlemen",
+            "bannerImage": "/2l0gBLpjcWo4ivmbHUhFIw3KGDn.jpg",
+            "premiereDate": "2024-03-07",
+            "seasonId": null,
+            "averageRating": 7.58,
+            "season": null,
+            "episode": null,
+            "description": null
+        },
+        {
+            "showId": 2190,
+            "position": 61,
+            "dateAdded": "2026-12-11T22:40:31Z",
+            "showName": "South Park",
+            "bannerImage": "/k7n2EVge7G77eMr3brztRGG1fFU.jpg",
+            "premiereDate": "1997-08-13",
+            "seasonId": 517335,
+            "averageRating": 7.06,
+            "season": {
+                "id": 517335,
+                "seasonId": 517335,
+                "airDate": "2026-09-16",
+                "episodeCount": 6,
+                "name": "Season 29",
+                "overview": "Join Stan, Kyle, Cartman and Kenny for the historic 29th season of South America.",
+                "posterPath": "/8tIvWw8SFbF1xEQID0VOE9Yx92m.jpg",
+                "seasonNumber": 29
             },
             "episode": null,
             "description": null

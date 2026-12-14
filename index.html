@@ -111,6 +111,7 @@
   const sAvg = avg(series.filter(s => s.rating != null).map(s => s.rating));
   const topFilm = films.find(f => f.slug === F.stats.lbExtremes.best[0]);
   const topSeries = series.filter(s => s.rating != null).reduce((a, b) => b.rating > a.rating ? b : a);
+  const icm = films.find(f => f.title === 'Ice Cream Man');
   const topGame = GA.games.reduce((a, b) => b.episodes.length > a.episodes.length ? b : a);
 
   /* ---------- Statistik-Trophäen (aus den Daten) ---------- */
@@ -226,8 +227,8 @@
         <h3>Nerd-Card-Nachprüfung des Jahres</h3>
         <p>Amtliche Klarstellung: <q>Entgegen aller anderslautenden Behauptungen ist Tabaluga – bisher – nie Teil des MCU gewesen.</q>
           Einige Mitglieder mussten zur Nachprüfung. Peter konnte seine Nerd-Card durch Gewaltkonsum und ein ausgewachsenes MCU-Projekt
-          zumindest teilweise restaurieren.</p>
-        ${eps(['GZ123', 'GZ136'])}
+          zumindest teilweise restaurieren. Das Projekt <q>geht auf die Zielgerade</q>, Statusberichte folgen bis Weihnachten.</p>
+        ${eps(['GZ123', 'GZ136', 'GZ141', 'GZ143'])}
       </article>
 
       <article class="card award">
@@ -268,6 +269,17 @@
           der Rest spielt Guess the Movie. Geek or Treat!</p>
         ${eps(['GZ136', 'GZ139'])}
       </article>
+
+      ${icm ? `<article class="card award">
+        <div class="badge" aria-hidden="true">🍦</div>
+        <span class="who">Peter</span>
+        <h3>Trash-Sommelier des Jahres</h3>
+        <p>Zum Jahresende <q>begeben wir uns in trashige Trash-Gefilde</q>, und Peter erweist sich <q>als herausragender Ratgeber bei der Auswahl
+          entsprechender Filme</q>. Das Ergebnis: <i>Ice Cream Man</i> ist mit ${num(icm.lbRating)} Sternen der am schlechtesten bewertete Film
+          der ganzen Jahresliste${icm.ratings.ckatzorke != null ? `, Christian gibt ihm ${icm.ratings.ckatzorke === 1 ? 'einen Stern' : num(icm.ratings.ckatzorke, 1) + ' Sterne'}` : ''}.
+          Dazu Kombucha, Re-Kill und ein Zauberer von Oz mit Untoten. Danke, Peter.</p>
+        ${eps(['GZ143'])}
+      </article>` : ''}
     </section>
 
     <section class="card">

@@ -162,13 +162,13 @@ def load_export(user):
     """Liest einen Letterboxd-Export (ZIP oder entpackter Ordner).
 
     Gesucht wird data/exports/<user>.zip oder data/exports/<user>/ bzw. jede ZIP
-    in data/exports/, deren Dateiname mit 'letterboxd-<user>-' beginnt.
+    in data/exports/, deren Dateiname mit 'letterboxd-<user>-' (oder 'letterboxd_<user>-') beginnt.
     Liefert {(norm_titel, jahr): rating|None} oder None, falls kein Export da ist.
     """
     exp = ROOT / "data" / "exports"
     files = {}
     folder = exp / user
-    zips = [exp / f"{user}.zip"] + sorted(exp.glob(f"letterboxd-{user}-*.zip"))
+    zips = [exp / f"{user}.zip"] + sorted(exp.glob(f"letterboxd[-_]{user}-*.zip"))
     if folder.is_dir():
         paths = [p.relative_to(folder).as_posix() for p in folder.rglob("*.csv")]
         read = lambda p: (folder / p).read_text(encoding="utf-8")
